@@ -1,0 +1,28 @@
+{
+    "name": "Platforms(YT, Twitch, TikTok, Inst, VK)(Create Profil)",
+    "steps": [
+        {
+            "action": "open_url",
+            "url": "https://studio.youtube.com/channel/UC6LrgSxjBDioFpljbehAq8w",
+            "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "delay": 3
+        },
+        {
+            "action": "open_url",
+            "url": "https://dashboard.twitch.tv/u/crycost/home",
+            "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "delay": 1
+        },
+        {
+            "action": "open_url",
+            "url": "https://vk.ru/wanawhye",
+            "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "delay": 1
+        },
+        {
+            "action": "open_app",
+            "path": "\"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\BlueStacks 5.lnk\"",
+            "delay": 5
+        }
+    ]
+}
