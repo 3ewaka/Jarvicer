@@ -6,7 +6,7 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import messagebox, ttk
 
-from core.config import LOGO_ICO, WORKFLOWS_DIR
+from core.config import LOGO_ICO, VERSION, WORKFLOWS_DIR
 from core.engine import Jarvicer
 from core.plugin_manager import ACTIONS, load_plugins
 from workflows.WorkflowLoader import load_all
@@ -239,7 +239,7 @@ class JarvicerApp:
 
         version_badge = tk.Label(
             footer,
-            text="v0.1",
+            text=f"v{VERSION}",
             font=("Segoe UI", 9, "bold"),
             bg=COLOR_NEON,
             fg=COLOR_BG,

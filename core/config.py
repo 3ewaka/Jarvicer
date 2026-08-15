@@ -6,3 +6,5 @@ DATA_DIR = BASE_DIR / "data"
 LOGS_DIR = BASE_DIR / "logs"
 ASSETS_DIR = BASE_DIR / "assets"
 LOGO_ICO = ASSETS_DIR / "logo.ico"
+
+VERSION = "0.1"
